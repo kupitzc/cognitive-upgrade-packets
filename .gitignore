@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env*
+private/
+assessments/
+intake/
+follow-up/
+*.personal.json
+*.personal.html

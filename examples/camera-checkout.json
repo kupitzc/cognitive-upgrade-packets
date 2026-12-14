@@ -1,0 +1,57 @@
+{
+  "version": "cognitive-upgrade/1",
+  "assessment": {
+    "episode": "Fictional case. At a tool library, two camera bodies were on the shelf. Only one compatible battery was charged. A volunteer had penciled in two overlapping loans.",
+    "their_move": "They counted the available bodies. When I suggested splitting a kit, they checked the battery rating and spotted that it would run out before the longer shoot ended.",
+    "my_move": "I listed what each borrower needed to finish a shoot, then circled the item both lists depended on.",
+    "comparison": "We both wanted each borrower to finish. Counting bodies suggested two kits; listing their dependencies exposed the shared battery before pickup. We did not time the approaches.",
+    "edge_hypothesis": "Changing the unit from an object on a shelf to a usable kit exposed a double booking. This helped with feasibility; it said nothing about battery life.",
+    "their_edge": "Their duration check caught a failure my kit count still missed. Their detail mattered even after we agreed how many kits existed.",
+    "rival_and_check": "I had seen the charging shelf and they had only seen the booking screen. Give us the same inventory. If they spot the conflict with their usual method, access to information can explain my apparent advantage."
+  },
+  "book": {
+    "title": "Two cameras, one battery",
+    "scene": "A fictional tool library has two penciled-in loans for the same afternoon. The shelf holds two camera bodies. Before confirming the bookings, a volunteer finds one charged battery between them.",
+    "offer": "I counted complete kits. That caught the double booking before pickup. You checked how long the battery would last, which my count missed. I think the two checks together could save a borrower a wasted trip.",
+    "question": "What would have made the biggest difference when you took the booking?",
+    "paths": [
+      {
+        "id": "count-kits",
+        "choice": "I counted two cameras. I would have booked both.",
+        "explanation": "When the shelf is the starting point, every visible body looks like a loan. The borrower needs a working bundle.",
+        "try": "Draw one box per borrower. Give each box a camera body, then try to put a different charged battery in each.",
+        "look_for": "One box stays open. Can you now name the one promise you would change before pickup?",
+        "if_helpful": "Keep the two-box check for quantities that have to be usable at the same time.",
+        "if_unhelpful": "If you already count kits but could not see battery status, try changing the booking view.",
+        "next_if_unhelpful": "change-the-view"
+      },
+      {
+        "id": "change-the-view",
+        "choice": "I know a camera needs a battery. My booking screen only showed the bodies.",
+        "explanation": "The decision may already be sound given what the screen told you. An extra fact at the point of booking could do more than an extra thinking step.",
+        "try": "On paper, add a charged-batteries column to the same two bookings. Make the decision again using your usual method.",
+        "look_for": "Does the conflict become obvious as soon as the missing fact is visible?",
+        "if_helpful": "Keep your method. Put the charged count where the next volunteer makes the promise.",
+        "if_unhelpful": "If one working kit still looks sufficient, check how long the borrowers need it.",
+        "next_if_unhelpful": "check-duration"
+      },
+      {
+        "id": "check-duration",
+        "choice": "I was already worried about the long shoot. Counting kits only gets me halfway.",
+        "explanation": "A battery can be available and still run out before the job ends. You may already have the stronger check for this borrower.",
+        "try": "Give one borrower a 90-minute shoot and the only battery a 45-minute runtime. Decide what you can honestly promise.",
+        "look_for": "Does the answer change even though the shelf still contains one complete kit?",
+        "if_helpful": "Keep the runtime check. Add it to the kit count and teach the other volunteer the case it catches.",
+        "if_unhelpful": "If the real issue is something else, name the promise the booking desk should be testing.",
+        "next_if_unhelpful": "rewrite"
+      }
+    ],
+    "rewrite_prompt": "What did you know at booking time? What were you trying to protect that these three readings missed?",
+    "transfer": {
+      "case": "Two rooms share one interpreter. Moving rooms takes 10 minutes. For Monday, class one ends at 2:00; the second class can start at 2:05 or 2:15. For Tuesday, class one ends at 4:40; the second can start at 5:00 or 4:45. Which start times can you promise?",
+      "usual_move": "Cover Tuesday. Do Monday your usual way and write down the starts you accepted. Then do Tuesday with the resource-and-duration check. If a difference turns up, swap the order on new schedules to see if it lasts.",
+      "success": "Count promises that can actually be kept. The new check catches an overlap or duration conflict the usual approach misses without declining a feasible booking.",
+      "miss": "If both methods catch the same conflicts, the example has shown no added decision benefit. If the extra check rejects a feasible booking, record the cost."
+    }
+  }
+}

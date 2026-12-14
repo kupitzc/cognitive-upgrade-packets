@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two cameras, one battery</title>
+<style>
+  :root { color-scheme:light; --ink:#213a33; --accent:#126048; --line:#ccd5c8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f5f3e9; color:var(--ink); font:1.125rem/1.6 "Source Sans 3",system-ui,sans-serif; }
+  main { max-width:46rem; margin:0 auto; padding:clamp(1rem,4vw,3rem); }
+  header { border-bottom:2px solid var(--ink); padding:.6rem 0 1rem; margin-bottom:1.4rem; }
+  header a { font:600 clamp(1.7rem,5vw,2.8rem)/1.1 "Spectral",Georgia,serif; color:inherit; text-decoration:none; }
+  h1 { font:600 1.65rem/1.2 "Spectral",Georgia,serif; }
+  h2 { font-size:1.08rem; line-height:1.4; margin:1.4rem 0 .25rem; }
+  p { margin:.35rem 0 .8rem; white-space:pre-line; }
+  a { color:var(--accent); text-underline-offset:.18em; }
+  a:focus-visible { outline:3px solid #aa6929; outline-offset:3px; }
+  nav { margin-top:1.5rem; padding-top:.75rem; border-top:1px solid var(--line); font-size:.95rem; }
+  .choices { list-style:none; padding:0; }
+  .choices a { display:block; margin:.5rem 0; padding:.7rem 1rem; border:1px solid var(--line);
+    border-left:4px solid var(--accent); background:#fffdf6; color:var(--ink); text-decoration:none; }
+  .choices a:hover { background:#e6eedf; }
+  .scene { font:1.3rem/1.55 "Spectral",Georgia,serif; }
+  .page { display:none; } .page:target { display:block; }
+  main:has(.page:target) .opening { display:none; }
+  @media print { main { max-width:none; padding:0; } .page, main:has(.page:target) .opening { display:block; }
+    .page { break-before:page; } nav { display:none; } }
+</style>
+<main><header><a href="#start">Two cameras, one battery</a></header>
+<section id="start" class="opening"><p class="scene">A fictional tool library has two penciled-in loans for the same afternoon. The shelf holds two camera bodies. Before confirming the bookings, a volunteer finds one charged battery between them.</p><h2>What helped me</h2><p>I counted complete kits. That caught the double booking before pickup. You checked how long the battery would last, which my count missed. I think the two checks together could save a borrower a wasted trip.</p><h2>What would have made the biggest difference when you took the booking?</h2><ul class="choices"><li><a href="#path-count-kits">I counted two cameras. I would have booked both.</a></li><li><a href="#path-change-the-view">I know a camera needs a battery. My booking screen only showed the bodies.</a></li><li><a href="#path-check-duration">I was already worried about the long shoot. Counting kits only gets me halfway.</a></li></ul><nav><a href="#rewrite">My reason is different</a> · <a href="#end">Leave it here</a></nav></section>
+<section id="path-count-kits" class="page"><h1>I counted two cameras. I would have booked both.</h1><p>When the shelf is the starting point, every visible body looks like a loan. The borrower needs a working bundle.</p><h2>Try it</h2><p>Draw one box per borrower. Give each box a camera body, then try to put a different charged battery in each.</p><h2>What to look for</h2><p>One box stays open. Can you now name the one promise you would change before pickup?</p><h2>If that helped</h2><p>Keep the two-box check for quantities that have to be usable at the same time.</p><p><a href="#transfer">Try a fresh case</a></p><h2>If it missed</h2><p>If you already count kits but could not see battery status, try changing the booking view.</p><p><a href="#path-change-the-view">I know a camera needs a battery. My booking screen only showed the bodies.</a></p><nav><a href="#start">Back to the choices</a> · <a href="#rewrite">My reason is different</a> · <a href="#end">Leave it here</a></nav></section>
+<section id="path-change-the-view" class="page"><h1>I know a camera needs a battery. My booking screen only showed the bodies.</h1><p>The decision may already be sound given what the screen told you. An extra fact at the point of booking could do more than an extra thinking step.</p><h2>Try it</h2><p>On paper, add a charged-batteries column to the same two bookings. Make the decision again using your usual method.</p><h2>What to look for</h2><p>Does the conflict become obvious as soon as the missing fact is visible?</p><h2>If that helped</h2><p>Keep your method. Put the charged count where the next volunteer makes the promise.</p><p><a href="#transfer">Try a fresh case</a></p><h2>If it missed</h2><p>If one working kit still looks sufficient, check how long the borrowers need it.</p><p><a href="#path-check-duration">I was already worried about the long shoot. Counting kits only gets me halfway.</a></p><nav><a href="#start">Back to the choices</a> · <a href="#rewrite">My reason is different</a> · <a href="#end">Leave it here</a></nav></section>
+<section id="path-check-duration" class="page"><h1>I was already worried about the long shoot. Counting kits only gets me halfway.</h1><p>A battery can be available and still run out before the job ends. You may already have the stronger check for this borrower.</p><h2>Try it</h2><p>Give one borrower a 90-minute shoot and the only battery a 45-minute runtime. Decide what you can honestly promise.</p><h2>What to look for</h2><p>Does the answer change even though the shelf still contains one complete kit?</p><h2>If that helped</h2><p>Keep the runtime check. Add it to the kit count and teach the other volunteer the case it catches.</p><p><a href="#transfer">Try a fresh case</a></p><h2>If it missed</h2><p>If the real issue is something else, name the promise the booking desk should be testing.</p><p><a href="#rewrite">My reason is different</a></p><nav><a href="#start">Back to the choices</a> · <a href="#rewrite">My reason is different</a> · <a href="#end">Leave it here</a></nav></section>
+<section id="transfer" class="page"><h1>Try a fresh case</h1><p>Two rooms share one interpreter. Moving rooms takes 10 minutes. For Monday, class one ends at 2:00; the second class can start at 2:05 or 2:15. For Tuesday, class one ends at 4:40; the second can start at 5:00 or 4:45. Which start times can you promise?</p><h2>Your usual approach</h2><p>Cover Tuesday. Do Monday your usual way and write down the starts you accepted. Then do Tuesday with the resource-and-duration check. If a difference turns up, swap the order on new schedules to see if it lasts.</p><h2>What would count as a gain</h2><p>Count promises that can actually be kept. The new check catches an overlap or duration conflict the usual approach misses without declining a feasible booking.</p><h2>What would change the verdict</h2><p>If both methods catch the same conflicts, the example has shown no added decision benefit. If the extra check rejects a feasible booking, record the cost.</p><nav><a href="#start">Back to the choices</a> · <a href="#rewrite">My reason is different</a> · <a href="#end">Leave it here</a></nav></section>
+<section id="rewrite" class="page"><h1>My reason is different</h1><p>What did you know at booking time? What were you trying to protect that these three readings missed?</p><nav><a href="#start">Back to the choices</a> · <a href="#end">Leave it here</a></nav></section>
+<section id="end" class="page"><h1>Leave it here</h1><p>You can come back to any branch later.</p><nav><a href="#start">Back to the choices</a></nav></section>
+</main>
+</html>
